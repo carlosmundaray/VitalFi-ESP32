@@ -1,0 +1,58 @@
+==============================================================================
+               VITALFI - PAQUETE DE INSTALACION PARA ESP32-S3
+                        (Compatible con Windows y Linux)
+==============================================================================
+
+Este paquete permite instalar el sistema VitalFi en cualquier placa ESP32-S3
+sin necesidad de instalar Python, PlatformIO ni ninguna otra herramienta.
+
+------------------------------------------------------------------------------
+CREDENCIALES WI-FI Y CONEXION (MODO ACCESS POINT AUTONOMO):
+------------------------------------------------------------------------------
+Una vez instalado el firmware y reiniciada la placa, el ESP32-S3 crea su
+propia red Wi-Fi independiente (ideal para zonas de rescate o sin internet):
+
+  - Nombre de Red (SSID) : VitalFi-Rescue-AP
+  - Contrasena (Password): vitalfi2026
+  - Canal Wi-Fi          : 6
+  - IP del Dispositivo   : 192.168.4.1
+  - Panel Web / Dashboard: http://192.168.4.1 (abrir en navegador de PC/movil)
+  - Puerto UDP de Datos  : 5500 (transmision continua de CSI y signos vitales)
+
+COMO VINCULAR LA APP VITALFI (ANDROID):
+  1. Enciende el ESP32-S3.
+  2. En tu telefono o tablet Android, busca redes Wi-Fi disponibles.
+  3. Conectate a la red "VitalFi-Rescue-AP" con la clave "vitalfi2026".
+  4. Abre la aplicacion VitalFi en tu telefono.
+  5. La app detectara automaticamente el flujo de telemetria por el puerto 5500.
+
+------------------------------------------------------------------------------
+INSTRUCCIONES PARA WINDOWS:
+------------------------------------------------------------------------------
+1. Conecta la placa ESP32-S3 por USB a la computadora.
+2. Haz doble clic en "INSTALAR_VITALFI.bat".
+3. Sigue las instrucciones en pantalla (el proceso dura unos 10 segundos).
+4. Al finalizar, presiona el boton RESET de la placa (o reconecta el USB).
+
+------------------------------------------------------------------------------
+INSTRUCCIONES PARA LINUX:
+------------------------------------------------------------------------------
+1. Conecta la placa ESP32-S3 por USB al equipo.
+2. Abre una terminal en esta carpeta.
+3. Dale permisos de ejecucion al script (solo la primera vez):
+     chmod +x INSTALAR_VITALFI.sh
+4. Ejecutalo:
+     ./INSTALAR_VITALFI.sh
+   (o con sudo si tu usuario no pertenece al grupo dialout: sudo ./INSTALAR_VITALFI.sh)
+5. Al finalizar, presiona el boton RESET de la placa.
+
+------------------------------------------------------------------------------
+CONTENIDO DEL PAQUETE:
+------------------------------------------------------------------------------
+- INSTALAR_VITALFI.bat : Instalador automatico de 1 clic para Windows.
+- INSTALAR_VITALFI.sh  : Instalador automatico para Linux (Bash).
+- esptool.exe          : Binario oficial de programacion para Windows (standalone).
+- esptool-linux        : Binario oficial de programacion para Linux (standalone 64-bit).
+- vitalfi_sistema.bin  : Imagen binaria compilada y protegida de VitalFi.
+- LEEME.txt            : Este archivo de guia y credenciales.
+==============================================================================
