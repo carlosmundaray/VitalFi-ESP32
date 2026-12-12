@@ -12,7 +12,7 @@ CREDENCIALES WI-FI Y CONEXION (MODO ACCESS POINT AUTONOMO):
 Una vez instalado el firmware y reiniciada la placa, el ESP32-S3 crea su
 propia red Wi-Fi independiente (ideal para zonas de rescate o sin internet):
 
-  - Nombre de Red (SSID) : VitalFi-Rescue-AP
+  - Nombre de Red (SSID) : VitalFi-Rescue-AP-2
   - Contrasena (Password): vitalfi2026
   - Canal Wi-Fi          : 6
   - IP del Dispositivo   : 192.168.4.1
@@ -22,7 +22,7 @@ propia red Wi-Fi independiente (ideal para zonas de rescate o sin internet):
 COMO VINCULAR LA APP VITALFI (ANDROID):
   1. Enciende el ESP32-S3.
   2. En tu telefono o tablet Android, busca redes Wi-Fi disponibles.
-  3. Conectate a la red "VitalFi-Rescue-AP" con la clave "vitalfi2026".
+  3. Conectate a la red "VitalFi-Rescue-AP-2" con la clave "vitalfi2026".
   4. Abre la aplicacion VitalFi en tu telefono.
   5. La app detectara automaticamente el flujo de telemetria por el puerto 5500.
 

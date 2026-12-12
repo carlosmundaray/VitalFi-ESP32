@@ -29,7 +29,7 @@ Al iniciar la placa flasheada, se levantará automáticamente el siguiente entor
 
 | Parámetro | Valor de Fábrica |
 | :--- | :--- |
-| **SSID (Nombre de Red Wi-Fi)** | `VitalFi-Rescue-AP` |
+| **SSID (Nombre de Red Wi-Fi)** | `VitalFi-Rescue-AP-2` |
 | **Contraseña (Password)** | `vitalfi2026` |
 | **Canal Wi-Fi** | `Canal 6 (2.4 GHz)` |
 | **Dirección IP del Sensor** | `192.168.4.1` |
@@ -74,7 +74,7 @@ Al iniciar la placa flasheada, se levantará automáticamente el siguiente entor
 
 1. Enciende el sensor **ESP32-S3**.
 2. En tu teléfono o tablet Android, ve a Configuración Wi-Fi y conéctate a:
-   - **Red**: `VitalFi-Rescue-AP`
+   - **Red**: `VitalFi-Rescue-AP-2`
    - **Clave**: `vitalfi2026`
 3. Abre la aplicación oficial **VitalFi**.
 4. La app detectará automáticamente el flujo continuo de paquetes UDP en el puerto `5500` y activará el motor de radar táctico 2D/3D.
